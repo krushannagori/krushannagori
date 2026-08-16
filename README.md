@@ -1,8 +1,11 @@
 <div align="center">
 
-  <!-- Typing SVG Banner -->
+  <!-- Aesthetic Waving Gradient Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Krishna%20Nagori&fontSize=42&fontAlignY=36&desc=Java%20%7C%20Spring%20Boot%20%7C%20AWS%20Cloud%20%7C%20Full-Stack%20Engineer&descAlignY=58&descSize=17&fontColor=ffffff" alt="Krishna Nagori Banner" width="100%" />
+
+  <!-- Fully URL-Encoded Typing SVG (Reliable Rendering) -->
   <a href="https://github.com/krushannagori">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=550&lines=Hi+there,+I'm+Krishna+Nagori!+👋;Java+%26+Spring+Boot+Developer;AWS+%26+Cloud+Enthusiast;Full-Stack+Engineer;Building+Scalable+%26+Robust+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=450&lines=Java+%26+Spring+Boot+Developer;AWS+%26+Cloud+Enthusiast;Full-Stack+Web+Engineer;Building+Scalable+Microservices" alt="Typing SVG" />
   </a>
 
   <p align="center">
