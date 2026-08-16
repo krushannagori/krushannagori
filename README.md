@@ -45,7 +45,7 @@ interests: [Distributed Systems, Cloud-Native Solutions, Clean Code, Performance
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <!-- Languages & Frameworks -->
+  <!-- Languages, Frameworks & Cloud -->
   <img src="https://skillicons.dev/icons?i=java,spring,aws,docker,postgres,mysql,mongodb,js,ts,react,nodejs,git,github,postman,maven,linux,vscode" alt="Tech Stack" />
 </div>
 
@@ -85,13 +85,11 @@ interests: [Distributed Systems, Cloud-Native Solutions, Clean Code, Performance
 
 ---
 
-### 🐍 Contribution Activity
+### 📈 Dynamic Contribution Graph
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krushannagori/krushannagori/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krushannagori/krushannagori/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/krushannagori/krushannagori/output/github-contribution-grid-snake.svg">
-</picture>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krushannagori&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%" />
+</div>
 
 ---
 
