@@ -35,7 +35,7 @@
 
 ---
 
-### 🖥️ Interactive Developer Console
+### Interactive Developer Console
 
 > Click any drawer below to inspect my engineering profile, architecture focus, and categorized stack.
 
@@ -86,12 +86,12 @@ open_to:
 
 ---
 
-### 🏗️ Interactive Project & Architecture Explorer
+### Interactive Project & Architecture Explorer
 
 > Expand any project card to inspect its live **system architecture diagram** (zoom & pan enabled by GitHub) and key engineering decisions.
 
 <details>
-<summary><b>🚚 Logistics & Delivery Tracking System</b> — <code>Java 21</code> · <code>Spring Boot 3.5</code> · <code>Jetty</code> · <code>WebSocket</code> · <code>React 19</code></summary>
+<summary><b>Logistics & Delivery Tracking System</b> — <code>Java 21</code> · <code>Spring Boot 3.5</code> · <code>Jetty</code> · <code>WebSocket</code> · <code>React 19</code></summary>
 <br/>
 
 Enterprise cloud-native microservices platform managing freight & parcel lifecycles from order ingestion and warehouse sorting to carrier assignment and live GPS telemetry broadcasting.
@@ -110,12 +110,12 @@ flowchart LR
 
 - **Why Embedded Jetty**: Tuned servlet container footprint by excluding default Tomcat in favor of Jetty for high-throughput real-time connections.
 - **Real-Time Telemetry**: Bi-directional `WebSocket + STOMP + SockJS` pipeline for instant shipment state transitions.
-- 👉 [**Inspect Repository**](https://github.com/krushannagori/logistics-delivery-tracking-system)
+- [**Inspect Repository**](https://github.com/krushannagori/logistics-delivery-tracking-system)
 
 </details>
 
 <details>
-<summary><b>🛡️ LinkVault</b> — <code>Python</code> · <code>AES-256-GCM</code> · <code>600k PBKDF2</code> · <code>Zero-Dependency Fallback</code></summary>
+<summary><b>LinkVault</b> — <code>Python</code> · <code>AES-256-GCM</code> · <code>600k PBKDF2</code> · <code>Zero-Dependency Fallback</code></summary>
 <br/>
 
 Encrypted desktop bookmark and safe link manager engineered for local zero-trust storage and crash resilience.
@@ -131,12 +131,12 @@ flowchart LR
 ```
 
 - **Hardened Desktop UX**: 5-minute inactivity auto-lock, 30-second clipboard auto-clear, exponential unlock backoff, and strict `http://`/`https://` URL validation.
-- 👉 [**Inspect Repository**](https://github.com/krushannagori/LinkVault)
+- [**Inspect Repository**](https://github.com/krushannagori/LinkVault)
 
 </details>
 
 <details>
-<summary><b>🔐 User-Auth-App</b> — <code>Serverless AWS</code> · <code>Spring Boot on Lambda</code> · <code>SAM</code> · <code>DynamoDB</code></summary>
+<summary><b>User-Auth-App</b> — <code>Serverless AWS</code> · <code>Spring Boot on Lambda</code> · <code>SAM</code> · <code>DynamoDB</code></summary>
 <br/>
 
 Serverless authentication microservice built with AWS SAM, custom Lambda Token Authorizer, DynamoDB, and AWS Secrets Manager.
@@ -161,22 +161,22 @@ sequenceDiagram
     GW->>API: Return Profile
 ```
 
-- 👉 [**Inspect Repository**](https://github.com/krushannagori/-User-Auth-App)
+- [**Inspect Repository**](https://github.com/krushannagori/-User-Auth-App)
 
 </details>
 
 <details>
-<summary><b>📧 kgmail (Smart FIFO Gmail Clone)</b> — <code>Java 21</code> · <code>Spring Boot 3.4.5</code> · <code>JWT</code> · <code>Material 3</code></summary>
+<summary><b>kgmail (Smart FIFO Gmail Clone)</b> — <code>Java 21</code> · <code>Spring Boot 3.4.5</code> · <code>JWT</code> · <code>Material 3</code></summary>
 <br/>
 
 Full-stack email client featuring a **Notification FIFO (First-In, First-Out) Priority Sorting Algorithm** so older unread messages never get buried beneath incoming newsletters, paired with JWT security, OpenAPI 3 / Swagger UI, and a Google Material 3 SPA.
 
-- 👉 [**Inspect Repository**](https://github.com/krushannagori/kgmail)
+- [**Inspect Repository**](https://github.com/krushannagori/kgmail)
 
 </details>
 
 <details>
-<summary><b>🤖 AI & Full-Stack Showcase</b> — <code>chaos-harvester-backend</code> · <code>mern-mart</code> · <code>node-to-plate</code> · <code>My-Portfolio</code></summary>
+<summary><b>AI & Full-Stack Showcase</b> — <code>chaos-harvester-backend</code> · <code>mern-mart</code> · <code>node-to-plate</code> · <code>My-Portfolio</code></summary>
 <br/>
 
 - [**chaos-harvester-backend**](https://github.com/krushannagori/chaos-harvester-backend) — Node.js + OpenAI scheduled pipeline transforming unstructured data into actionable insights.
@@ -188,22 +188,22 @@ Full-stack email client featuring a **Notification FIFO (First-In, First-Out) Pr
 
 ---
 
-### 🚀 Live Repository Spotlight
+### Live Repository Spotlight
 
 <!-- LIVE-REPOS:START -->
 | Repository | Stack | Highlights | Stars | Updated |
 | :--- | :---: | :--- | :---: | :---: |
-| [**LinkVault**](https://github.com/krushannagori/LinkVault) | `Python` | Encrypted desktop bookmark and safe link manager built with Python & Tkinter (AES-256... | ⭐ 0 | `2026-11-10` |
-| [**logistics-delivery-tracking-system**](https://github.com/krushannagori/logistics-delivery-tracking-system) | `JavaScript` | Enterprise Logistics & Delivery Tracking System - Microservices (Jetty, Spring Boot 3... | ⭐ 0 | `2026-08-17` |
-| [**kgmail**](https://github.com/krushannagori/kgmail) | `Java` | Fullstack Gmail Clone with Smart FIFO Priority Queue (Spring Boot 3.4.5, Java 21, JWT) | ⭐ 0 | `2026-08-17` |
-| [**claudelocal**](https://github.com/krushannagori/claudelocal) | `JavaScript` | Local React web client interface | ⭐ 0 | `2026-08-16` |
-| [**-User-Auth-App**](https://github.com/krushannagori/-User-Auth-App) | `Java` | AWS Lambda Auth API with SAM | ⭐ 0 | `2026-07-02` |
-| [**mern-mart**](https://github.com/krushannagori/mern-mart) | `JavaScript` | mern-mart is a full-stack e-commerce web app built using the MERN stack (MongoDB, Exp... | ⭐ 0 | `2025-05-20` |
+| [**LinkVault**](https://github.com/krushannagori/LinkVault) | `Python` | Encrypted desktop bookmark and safe link manager built with Python & Tkinter (AES-256... | 0 | `2026-11-10` |
+| [**logistics-delivery-tracking-system**](https://github.com/krushannagori/logistics-delivery-tracking-system) | `JavaScript` | Enterprise Logistics & Delivery Tracking System - Microservices (Jetty, Spring Boot 3... | 0 | `2026-08-17` |
+| [**kgmail**](https://github.com/krushannagori/kgmail) | `Java` | Fullstack Gmail Clone with Smart FIFO Priority Queue (Spring Boot 3.4.5, Java 21, JWT) | 0 | `2026-08-17` |
+| [**claudelocal**](https://github.com/krushannagori/claudelocal) | `JavaScript` | Local React web client interface | 0 | `2026-08-16` |
+| [**-User-Auth-App**](https://github.com/krushannagori/-User-Auth-App) | `Java` | AWS Lambda Auth API with SAM | 0 | `2026-07-02` |
+| [**mern-mart**](https://github.com/krushannagori/mern-mart) | `JavaScript` | mern-mart is a full-stack e-commerce web app built using the MERN stack (MongoDB, Exp... | 0 | `2025-05-20` |
 <!-- LIVE-REPOS:END -->
 
 ---
 
-### 📊 Self-Hosted Live Telemetry & Activity
+### Self-Hosted Live Telemetry & Activity
 
 <div align="center">
   <img src="./assets/github-stats.svg" alt="GitHub Telemetry" width="49%" />
@@ -228,19 +228,19 @@ Full-stack email client featuring a **Notification FIFO (First-In, First-Out) Pr
 
 ---
 
-### 💬 Interactive Community Guestbook & AMA Wall
+### Interactive Community Guestbook & AMA Wall
 
 Want to say hello, ask a question about microservices/AWS, or endorse a skill? Click any action below — a GitHub Action automatically publishes your note right here!
 
 <div align="center">
   <a href="https://github.com/krushannagori/krushannagori/issues/new?template=guestbook.yml&title=Guestbook%3A+Hello!">
-    <img src="https://img.shields.io/badge/✍️_Sign_Guestbook-6366F1?style=for-the-badge" alt="Sign Guestbook"/>
+    <img src="https://img.shields.io/badge/Sign_Guestbook-6366F1?style=for-the-badge" alt="Sign Guestbook"/>
   </a>
   <a href="https://github.com/krushannagori/krushannagori/issues/new?template=ama.yml&title=AMA%3A+">
-    <img src="https://img.shields.io/badge/💬_Ask_Me_Anything-0EA5E9?style=for-the-badge" alt="Ask Me Anything"/>
+    <img src="https://img.shields.io/badge/Ask_Me_Anything-0EA5E9?style=for-the-badge" alt="Ask Me Anything"/>
   </a>
   <a href="https://github.com/krushannagori/krushannagori/issues/new?template=endorse.yml&title=Endorse%3A+Java+%26+Spring+Boot">
-    <img src="https://img.shields.io/badge/⭐_Endorse_a_Skill-10B981?style=for-the-badge" alt="Endorse a Skill"/>
+    <img src="https://img.shields.io/badge/Endorse_a_Skill-10B981?style=for-the-badge" alt="Endorse a Skill"/>
   </a>
 </div>
 
@@ -249,7 +249,7 @@ Want to say hello, ask a question about microservices/AWS, or endorse a skill? C
 <!-- GUESTBOOK:START -->
 | Visitor | Type | Note | Date |
 | :--- | :---: | :--- | :---: |
-| [@krushannagori](https://github.com/krushannagori) | `✍️ Guestbook` | Welcome to my interactive GitHub profile! Leave a note or AMA anytime. | `2026-12-06` |
+| [@krushannagori](https://github.com/krushannagori) | `Guestbook` | Welcome to my interactive GitHub profile! Leave a note or AMA anytime. | `2026-12-06` |
 <!-- GUESTBOOK:END -->
 
 ---
@@ -258,6 +258,6 @@ Want to say hello, ask a question about microservices/AWS, or endorse a skill? C
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Tech Quote" />
   <br/><br/>
   <!-- LAST-UPDATED:START -->
-<sub>🔄 Live telemetry & repo spotlight auto-synced: `2026-12-06 16:52 UTC`</sub>
+<sub>Live telemetry & repo spotlight auto-synced: `2026-12-06 16:54 UTC`</sub>
 <!-- LAST-UPDATED:END -->
 </div>

@@ -225,7 +225,7 @@ def render_header_svg(stats: dict) -> str:
   </g>
   <g transform="translate(625, 166)">
     <rect width="193" height="32" rx="8" fill="#312e81" fill-opacity="0.55" stroke="#6366f1" stroke-width="1"/>
-    <text x="16" y="20.5" class="mono" font-size="11.5" fill="#c7d2fe">⚡ AUTO-SYNCED VIA CI</text>
+    <text x="16" y="20.5" class="mono" font-size="11.5" fill="#c7d2fe">AUTO-SYNCED VIA CI</text>
   </g>
 </svg>
 """
@@ -275,7 +275,7 @@ def render_stats_svg(stats: dict) -> str:
     @keyframes fadeIn {{ to {{ opacity: 1; }} }}
   </style>
   <rect width="495" height="215" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <text x="24" y="30" class="sans" font-size="15" font-weight="700" fill="#818cf8">⚡ GitHub Telemetry</text>
+  <text x="24" y="30" class="sans" font-size="15" font-weight="700" fill="#818cf8">GitHub Telemetry</text>
   <text x="471" y="30" text-anchor="end" class="mono" font-size="11" fill="#64748b">@{html.escape(USERNAME)}</text>
   <line x1="24" y1="40" x2="471" y2="40" stroke="#21262d" stroke-width="1"/>
 
@@ -340,7 +340,7 @@ def render_top_langs_svg(langs: list[tuple[str, int, str]]) -> str:
     @keyframes growX {{ from {{ transform: scaleX(0); }} to {{ transform: scaleX(1); }} }}
   </style>
   <rect width="495" height="215" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <text x="24" y="30" class="sans" font-size="15" font-weight="700" fill="#38bdf8">🧬 Language DNA</text>
+  <text x="24" y="30" class="sans" font-size="15" font-weight="700" fill="#38bdf8">Language DNA</text>
   <text x="471" y="30" text-anchor="end" class="mono" font-size="11" fill="#64748b">BY CODE VOLUME</text>
   <g clip-path="url(#barClip)">
     {''.join(bar_segments)}
@@ -411,7 +411,7 @@ def render_activity_svg(days_30: list[dict]) -> str:
     @keyframes drawLine {{ to {{ stroke-dashoffset: 0; }} }}
   </style>
   <rect width="850" height="220" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <text x="24" y="30" class="sans" font-size="15" font-weight="700" fill="#34d399">📈 30-Day Contribution Pulse</text>
+  <text x="24" y="30" class="sans" font-size="15" font-weight="700" fill="#34d399">30-Day Contribution Pulse</text>
   <text x="826" y="30" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">TOTAL: <tspan fill="#f8fafc" font-weight="700">{total_30}</tspan> · PEAK: <tspan fill="#38bdf8" font-weight="700">{peak_c}/day</tspan></text>
 
   {''.join(grid_lines)}
@@ -459,7 +459,7 @@ def build_live_repos_markdown(repos: list[dict]) -> str:
             desc = desc[:85].rstrip() + "..."
         stars = r.get("stargazerCount", 0)
         pushed = r["pushedAt"][:10]
-        lines.append(f"| [**{name}**]({url}) | `{lang}` | {desc} | ⭐ {stars} | `{pushed}` |")
+        lines.append(f"| [**{name}**]({url}) | `{lang}` | {desc} | {stars} | `{pushed}` |")
     return "\n".join(lines)
 
 
@@ -526,7 +526,7 @@ def main() -> None:
         readme = README_PATH.read_text(encoding="utf-8")
         readme = replace_section(readme, "LIVE-REPOS", build_live_repos_markdown(repos))
         now_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-        readme = replace_section(readme, "LAST-UPDATED", f"<sub>🔄 Live telemetry & repo spotlight auto-synced: `{now_utc}`</sub>")
+        readme = replace_section(readme, "LAST-UPDATED", f"<sub>Live telemetry & repo spotlight auto-synced: `{now_utc}`</sub>")
         README_PATH.write_text(readme, encoding="utf-8")
 
     print(f"Generated SVGs and updated profile for @{USERNAME}: {stats}")

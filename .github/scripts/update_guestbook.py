@@ -54,11 +54,11 @@ def main() -> None:
     lower_title = title.strip().lower()
 
     if lower_title.startswith("ama:"):
-        tag = "💬 AMA"
+        tag = "AMA"
     elif lower_title.startswith("endorse:"):
-        tag = "⭐ Endorse"
+        tag = "Endorse"
     else:
-        tag = "✍️ Guestbook"
+        tag = "Guestbook"
 
     message = extract_message(body, re.sub(r"^(guestbook|ama|endorse)\s*:\s*", "", title, flags=re.I))
     if not message:
