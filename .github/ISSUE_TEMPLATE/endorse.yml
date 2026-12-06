@@ -1,0 +1,24 @@
+name: "⭐ Endorse a Skill"
+description: "Endorse a technology or project on Krishna's profile."
+title: "Endorse: "
+labels: ["endorsement"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: "Skill / Area to Endorse"
+      options:
+        - "Java & Spring Boot"
+        - "Microservices & System Design"
+        - "AWS Cloud & Serverless"
+        - "Full-Stack (React / Node.js)"
+        - "Security & Cryptography (LinkVault)"
+    validations:
+      required: true
+  - type: input
+    id: note
+    attributes:
+      label: "Optional Comment"
+      placeholder: "Endorsing Java & Spring Boot — super clean code!"
+    validations:
+      required: false

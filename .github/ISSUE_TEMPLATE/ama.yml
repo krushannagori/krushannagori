@@ -1,0 +1,17 @@
+name: "💬 Ask Me Anything"
+description: "Ask Krishna a question about Java, Spring Boot, AWS, or full-stack engineering."
+title: "AMA: "
+labels: ["ama"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about backend architecture, Java/Spring Boot, AWS, or my projects! Your question will appear on my profile wall automatically.
+  - type: input
+    id: question
+    attributes:
+      label: "Your Question"
+      description: "What would you like to ask?"
+      placeholder: "How did you structure WebSocket STOMP scaling in your logistics system?"
+    validations:
+      required: true

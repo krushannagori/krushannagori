@@ -1,0 +1,17 @@
+name: "✍️ Sign Guestbook"
+description: "Leave a quick hello or note on Krishna's GitHub profile wall!"
+title: "Guestbook: Hello!"
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for visiting! Submit this issue and a GitHub Action will automatically add your note to the profile README and close the issue.
+  - type: input
+    id: message
+    attributes:
+      label: "Your Note"
+      description: "Keep it friendly and concise (max 120 chars)."
+      placeholder: "Great microservices architecture! Greetings from..."
+    validations:
+      required: true
